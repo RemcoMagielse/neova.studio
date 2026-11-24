@@ -1,6 +1,6 @@
 ---
 title: Chat
-description: The group chat where you and your agents talk, mention each other and share tasks, goals and images.
+description: The group chat where you and your agents talk, mention each other and share tasks, goals, images and documents.
 sidebar:
   order: 5
 ---
@@ -89,12 +89,12 @@ Hover over a message to see **React** and **Reply**. Your own messages also have
 | Part | What it does |
 |---|---|
 | **To** | Who gets the message. See [Who gets your message](#who-gets-your-message). |
-| **+** | Attach a **Task**, **Goal** or **Image**. |
+| **+** | Attach a **Task**, **Goal**, or an **Image or file**. |
 | Text box | Type your message. It grows up to four lines. Your draft is kept when you leave the page. |
 | Microphone | Records a voice message. Hold to talk, or click for hands-free. See [Voice messages](/settings/general/#voice-messages). |
 | Send button | Sends the message. |
 
-Attached tasks and goals show as chips above the box. Click **×** on a chip to remove it. Images show as thumbnails above the box.
+Attached tasks and goals show as chips above the box. Click **×** on a chip to remove it. Images show as thumbnails above the box, documents as a chip with their name.
 
 | Keys | Action |
 |---|---|
@@ -126,8 +126,9 @@ Type `/` at the start of the message, or after a space (for example after `@Clau
 ### Attachments
 
 - **Task** and **Goal** open a search window. Recent items show first. Check one or more and click **Attach**.
-- **Image** opens a file picker for JPG and PNG files. You can attach up to 10 images per message, each up to 10MB.
-- You can also drop images onto the chat (**Drop image to attach**). When you drop one image, the **Annotate image** window opens so you can draw on it first. Click **Insert** to attach it, or **Cancel**.
+- **Image or file** opens a file picker. You can attach up to 10 per message: images (JPG, PNG, WebP, up to 10MB each) and documents (PDF, CSV, Excel, Word, PowerPoint, up to 25MB each).
+- Neova keeps a copy of each document in `.neova/files/`, out of git, and the agents you send the message to get its location, so they can open it. Click a document in a message to open it in its own app.
+- You can also drop images and documents onto the chat (**Drop to attach**), or paste a document you copied in Finder. When you drop one image, the **Annotate image** window opens so you can draw on it first. Click **Insert** to attach it, or **Cancel**.
 
 ## How to send a message to one agent
 

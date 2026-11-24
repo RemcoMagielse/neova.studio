@@ -38,6 +38,8 @@ A longer document comes back as page 1, with `pages` and `hasMore` set and an ou
 | `move_to_stage` | Moves a task to another stage. | `id`*, `stage`* |
 | `link_task` | Links two tasks. Built-in types: `blocks`, `blocked-by`, `related`, `parent`, `child`, `duplicate`. Any other text also works. | `taskId`*, `targetTaskId`*, `type`* |
 | `unlink_task` | Removes a link between two tasks. | `taskId`*, `targetTaskId`* |
+| `add_deliverable` | Adds what a task produced: a file or a link. It shows on the task, its board card and its goal. A file from outside the project is copied into `.neova/deliverables/`. | `taskId`*, `title`*, `path` or `url`, `kind` |
+| `remove_deliverable` | Removes a deliverable from a task. | `taskId`*, `id`* |
 | `assign_task` | Assigns a task to an agent or to you (`"user"`). An assigned agent gets a message about it. | `taskId`*, `assignee`* |
 | `unassign_task` | Removes an agent or `"user"` from a task's assignees. | `taskId`*, `assignee`* |
 | `pick_up_task` | Marks an agent as working on a task now. Several agents can pick up one task. | `taskId`*, `agent`* |
