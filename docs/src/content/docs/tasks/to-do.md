@@ -45,12 +45,30 @@ Done to-dos are cleared automatically seven days after you ticked them off.
 
 Rest the pointer on a to-do and click **×**. If it has a bell or a note, the agent is told you removed it without doing it, with your note.
 
+## To-dos with steps
+
+Sometimes an agent needs you to do several things in a row, like merging a pull request, building on your Mac and checking the website. It then puts one to-do with steps on your list. Instead of a checkbox, the card shows how many steps are done, like **2/5**, and lists the steps under the text. The next step is highlighted.
+
+Each step can have one button:
+
+- **Copy** copies text the agent prepared, like release notes.
+- **Run in terminal** opens a new terminal under **Tools › Terminal** and runs the command. The command is shown under the step first, so you can read it before you click.
+- **Open PR #123** or **Open link** opens the page in your browser.
+
+Tick each step off when you've done it. You can tick steps in any order.
+
+A bell on a step means the agent checks your work after it, for example after a merge. When you tick that step off, the agent gets a message, and the steps after it are greyed out until it answers. Its answer shows under the step, and then you go on.
+
+Rest the pointer on a step and click **Add a note** to tell the agent something about it. Your notes go with the agent's next message: after a step with a bell, or when you've done every step.
+
+When you tick off the last step, the to-do moves under **Show n done** and the agent hears that you're finished.
+
 ## On your phone
 
 Open to-dos also show in the **Inbox** of Neova Capsule, on the phone and in the browser, below the questions. Tap **Done** to tick one off: it's done on the Mac too, and an agent that waits for it carries on. A note you wrote on the Mac goes to the agent as well. The project has to be open in Neova Studio.
 
 ## What agents do
 
-Agents add to-dos with the `add_todo` tool, and can tick off or remove the ones they added themselves, for example when they can see you've done it. They can't change your own to-dos or another agent's. See [MCP tools](/reference/mcp-tools/#to-do).
+Agents add to-dos with the `add_todo` tool, with or without steps, answer after a step with a bell with `answer_todo_step`, and can tick off or remove the ones they added themselves, for example when they can see you've done it. They can't change your own to-dos or another agent's. See [MCP tools](/reference/mcp-tools/#to-do).
 
 The list is saved in the project, in `.neova/todos.json`.

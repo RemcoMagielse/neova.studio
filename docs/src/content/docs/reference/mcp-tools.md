@@ -88,7 +88,8 @@ The user's [To do](/tasks/to-do/) list: small actions only they can do.
 
 | Tool | What it does | Main parameters |
 |---|---|---|
-| `add_todo` | Puts an action on the list. One paragraph, at most 600 characters. | `text`*, `taskId`, `notifyOnDone` (the agent gets a message when the user ticks it off or removes it) |
+| `add_todo` | Puts an action on the list. One paragraph, at most 600 characters. | `text`*, `taskId`, `notifyOnDone` (the agent gets a message when the user ticks it off or removes it), `steps` (at most 12; each `text`* with one of `copy`, `command` or `url` + `label`, and `checkAfter`) |
+| `answer_todo_step` | Answers after the user did a `checkAfter` step; the next steps open up. | `id`*, `stepId`*, `text`* |
 | `list_todos` | Lists the to-dos: open ones oldest first. | `includeDone` (default false) |
 | `complete_todo` | Ticks off a to-do the agent added itself. | `id`* |
 | `remove_todo` | Removes a to-do the agent added itself. | `id`* |
