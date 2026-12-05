@@ -55,6 +55,28 @@ The **⋯** menu has:
 
 Below the header is the goal's description, in a text editor with Markdown formatting and replacement fields. Click the **Expand the goal text** button at the bottom right to give the description the full page. The task list folds into one line. Click that line, or the button again, to show the tasks.
 
+### A goal as the spec
+
+Write a goal as a spec, and your agents know what to build and when to stop. Use four headings in the description:
+
+```markdown
+## What we want
+A basic chat app for our team.
+
+## Features
+- [ ] Chat with each other
+- [ ] Add files
+
+## Not in scope
+- Video calls
+
+## Done when
+- [ ] It runs locally
+- [ ] I reviewed the designs
+```
+
+Agents plan their tasks per feature. When a feature is delivered, or a **Done when** line is met, the agent ticks it and writes a short note or proof under it. Lines that start with "I" are yours to tick; agents leave them for you.
+
 ## Tasks
 
 The **Tasks** section lists the tasks linked to the goal. Its header shows how many are done, for example **3 of 8 done**.
@@ -180,4 +202,4 @@ Closing is refused while an agent is still working in the folder.
 - [Settings › Version history](/settings/workflow/#goal-worktrees) to turn on goal folders.
 - [Boards](/tasks/boards/) to move a goal's tasks between columns.
 - [Git](/tools/git/) for the goal branches and the **Working in** folder picker.
-- MCP tools for goals: `create_goal`, `get_goal`, `list_goals`, `update_goal`, `delete_goal`, `link_task_to_goal`, `unlink_task_from_goal`, `get_goal_progress`, `enter_goal` and `request_merge`. See [MCP tools](/reference/mcp-tools/).
+- MCP tools for goals: `create_goal`, `get_goal`, `list_goals`, `update_goal`, `delete_goal`, `link_task_to_goal`, `unlink_task_from_goal`, `get_goal_progress`, `tick_goal_item`, `enter_goal` and `request_merge`. See [MCP tools](/reference/mcp-tools/).

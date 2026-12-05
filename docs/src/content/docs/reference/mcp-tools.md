@@ -121,6 +121,7 @@ The user's [To do](/tasks/to-do/) list: small actions only they can do.
 | `delete_goal` | Deletes a goal. Its linked tasks stay. | `id`* |
 | `link_task_to_goal` | Links a task to a goal. | `goalId`*, `taskId`* |
 | `unlink_task_from_goal` | Removes a task from a goal. | `goalId`*, `taskId`* |
+| `tick_goal_item` | Ticks off a line of a goal's spec: a feature that is delivered, or a done-when line that is met. The note goes under the line. Lines that start with "I" are yours and are refused. | `goalId`*, `item`*, `note`*, `checked` |
 | `get_goal_progress` | Returns the total, the completed count and the percentage. Each task counts for an equal share; an open task earns part of its share by its column on the board. | `goalId`* |
 | `enter_goal` | Switches the agent to the goal's own folder and branch, and returns the folder path. `null` switches back to the main folder. Neova shows where the agent works. | `goalId`* (ID or `null`) |
 | `request_merge` | Merges a goal's branch into main, as a fast-forward in your main folder. Answers `behind` when the goal branch needs main merged in first, and `overlap` when you have uncommitted edits in the same files. | `goalId`* |
