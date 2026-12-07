@@ -135,7 +135,7 @@ Neova asks for the microphone the first time you talk. If access is off, Neova s
 Dictation types what you say into the field you are in: a task, a goal, a wiki page, a search box or an agent's terminal.
 
 - Hold **⌥ Space** while you talk, or tap it, depending on **Talk shortcut**.
-- A pill under the field shows **Listening · Esc to stop** and the words so far. When you stop, it shows **Writing out…** and then puts the text at the cursor.
+- A bar under the field shows the words so far and dots that move with your voice. Press **✓** or **Enter** to put the words in: it shows **Writing out…** and then puts the text at the cursor. Press **✕** or **Esc** to throw them away.
 - In an agent's terminal, the text is typed but not sent. Press Enter to send it.
 - When no field has focus, the text goes to the Chat draft.
 - **⌘Z** undoes a whole dictation in one step.
